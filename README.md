@@ -1,10 +1,10 @@
-# SwanList
+# LinkedList
 
 [![Swift 6](https://img.shields.io/badge/Swift-6-F49124.svg)](https://www.swift.org/)
 [![Swift Package Manager](https://img.shields.io/badge/Swift_Package_Manager-compatible-52B1F4.svg)](https://www.swift.org/documentation/package-manager/)
 [![Platforms](https://img.shields.io/badge/platforms-macOS_%7C_iOS_%7C_tvOS_%7C_watchOS-52B1F4.svg)](#requirements)
-![Repository Size](https://img.shields.io/github/repo-size/SwanSuite/SwanList?color=lightgray)
-[![GitHub release](https://img.shields.io/github/v/release/SwanSuite/SwanList?color=52B1F4)](https://github.com/SwanSuite/SwanList/releases)
+![Repository Size](https://img.shields.io/github/repo-size/SwanSuite/LinkedList?color=lightgray)
+[![GitHub release](https://img.shields.io/github/v/release/SwanSuite/LinkedList?color=52B1F4)](https://github.com/SwanSuite/LinkedList/releases)
 
 [![Русский](https://img.shields.io/badge/Language-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-52B1F4.svg)](README.ru.md)
 
@@ -21,15 +21,15 @@ Swift 6.0 or later. The package uses SwanCore for its locking protocols and impl
 
 ## Installation
 
-Add the package dependency and link the `SwanList` product to your target.
+Add the package dependency and link the `LinkedList` product to your target.
 
 ```swift
-.package(url: "https://github.com/SwanSuite/SwanList", from: "1.2.0")
+.package(url: "https://github.com/SwanSuite/LinkedList", from: "1.0.0")
 ```
 
 ## Overview
 
-`List<T, Lock>` is a doubly linked list in SwanList. It supports **O(1)** mutations at either end and holds the read lock for the duration of a traversal.
+`List<T, Lock>` is a doubly linked list in LinkedList. It supports **O(1)** mutations at either end and holds the read lock for the duration of a traversal.
 
 ---
 
@@ -171,7 +171,7 @@ Leverage left-associative data pipelines to feed data continuously into the coll
 
 ```swift
 import os
-import SwanList
+import LinkedList
 
 let queue = List<String, OSAllocatedUnfairLock<Void>>()
 
@@ -189,7 +189,7 @@ Leverage right-associative vertical pipelines to stack entries on the collection
 
 ```swift
 import SwanCore
-import SwanList
+import LinkedList
 
 let stack = List<Int, VoidLock>()
 
@@ -207,7 +207,7 @@ When operational boundaries are dictated at runtime, utilize dynamic target mapp
 
 ```swift
 import SwanCore
-import SwanList
+import LinkedList
 
 func insert<T: Sendable>(payload: T, into list: List<T, RWLock>, at target: ModifyTarget) {
     // Dynamically routes execution into pushFront or pushBack paths

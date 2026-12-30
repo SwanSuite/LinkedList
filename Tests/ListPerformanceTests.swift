@@ -1,6 +1,6 @@
 //
 //  ListPerformanceTests.swift
-//  SwanList
+//  LinkedList
 //
 //  Created by Stanislav Pletnev on 2026-08-10.
 //  Copyright © 2026 SwanSuite. Licensed under the MIT License.
@@ -10,7 +10,7 @@ import Dispatch
 import Foundation
 import os
 import SwanCore
-import SwanList
+import LinkedList
 import Testing
 
 extension Tag {

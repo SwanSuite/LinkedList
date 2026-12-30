@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run the SwanList performance suite in Release and summarize its measurements."""
+"""Run the LinkedList performance suite in Release and summarize its measurements."""
 
 import argparse
 from collections import defaultdict
@@ -33,7 +33,7 @@ def run_tests(command):
             _, workload, lock, duration = line.split()
             samples[workload, lock] = float(duration)
     if not samples:
-        raise SystemExit("The test run returned no SwanList benchmark measurements.")
+        raise SystemExit("The test run returned no LinkedList benchmark measurements.")
     return samples
 
 
@@ -60,7 +60,7 @@ def main():
             measurements[key].append(elapsed)
 
     report = [
-        "# SwanList benchmark results",
+        "# LinkedList benchmark results",
         "",
         f"Release build on macOS, with {args.iterations} measured runs after one warm-up.",
         "",

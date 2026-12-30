@@ -1,6 +1,6 @@
 //
 //  ListConcurrencyTests.swift
-//  SwanList
+//  LinkedList
 //
 //  Copyright © 2026 SwanSuite. Licensed under the MIT License.
 //
@@ -8,7 +8,7 @@
 import Foundation
 import os
 import SwanCore
-@_spi(ListObservation) import SwanList
+@_spi(ListObservation) import LinkedList
 import Testing
 
 struct ListConcurrencyTests {

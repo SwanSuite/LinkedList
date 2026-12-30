@@ -1,6 +1,6 @@
 //
 //  List+Insertion.swift
-//  SwanList
+//  LinkedList
 //
 //  Copyright © 2026 SwanSuite. Licensed under the MIT License.
 //

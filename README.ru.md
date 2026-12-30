@@ -1,12 +1,12 @@
-# SwanList
+# LinkedList
 
-SwanList — пакет Swift со связными списками и настраиваемой синхронизацией. `List` — двусвязный список, `WeakList` хранит слабые ссылки на объекты, а `ForwardList` — односвязный список.
+LinkedList — пакет Swift со связными списками и настраиваемой синхронизацией. `List` — двусвязный список, `WeakList` хранит слабые ссылки на объекты, а `ForwardList` — односвязный список.
 
 [![Swift 6](https://img.shields.io/badge/Swift-6-F49124.svg)](https://www.swift.org/)
 [![Swift Package Manager](https://img.shields.io/badge/Swift_Package_Manager-compatible-52B1F4.svg)](https://www.swift.org/documentation/package-manager/)
 [![Platforms](https://img.shields.io/badge/platforms-macOS_%7C_iOS_%7C_tvOS_%7C_watchOS-52B1F4.svg)](#требования)
-![Repository Size](https://img.shields.io/github/repo-size/SwanSuite/SwanList?color=lightgray)
-[![GitHub release](https://img.shields.io/github/v/release/SwanSuite/SwanList?color=52B1F4)](https://github.com/SwanSuite/SwanList/releases)
+![Repository Size](https://img.shields.io/github/repo-size/SwanSuite/LinkedList?color=lightgray)
+[![GitHub release](https://img.shields.io/github/v/release/SwanSuite/LinkedList?color=52B1F4)](https://github.com/SwanSuite/LinkedList/releases)
 
 [![English](https://img.shields.io/badge/Language-English-EBAC73.svg)](README.md)
 
@@ -23,10 +23,10 @@ Swift 6.0 или новее. Протоколы и реализации блок
 
 ## Подключение
 
-Добавьте пакет к зависимостям и подключите продукт `SwanList` к таргету.
+Добавьте пакет к зависимостям и подключите продукт `LinkedList` к таргету.
 
 ```swift
-.package(url: "https://github.com/SwanSuite/SwanList", from: "1.2.0")
+.package(url: "https://github.com/SwanSuite/LinkedList", from: "1.0.0")
 ```
 
 ## Операции со списком
@@ -44,7 +44,7 @@ Swift 6.0 или новее. Протоколы и реализации блок
 
 ```swift
 import os
-import SwanList
+import LinkedList
 
 let queue = List<String, OSAllocatedUnfairLock<Void>>()
 queue <+ "Первая задача" <+ "Вторая задача"
@@ -73,7 +73,7 @@ value +> list                       list <+ value
 
 ```swift
 import SwanCore
-import SwanList
+import LinkedList
 
 let stack = List<Int, VoidLock>()
 100 +> 200 +> 300 +> stack
@@ -87,7 +87,7 @@ while let value: Int = ^stack {
 
 ```swift
 import SwanCore
-import SwanList
+import LinkedList
 
 func insert<T: Sendable>(payload: T, into list: List<T, RWLock>, at target: ModifyTarget) {
     list.push(payload, target: target)

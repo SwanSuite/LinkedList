@@ -1,6 +1,6 @@
 //
 //  List+Protocols.swift
-//  SwanList
+//  LinkedList
 //
 //  Created by Stanislav Pletnev on 2026-08-07.
 //  Copyright © 2026 SwanSuite. Licensed under the MIT License.

@@ -1,6 +1,6 @@
 //
 //  ListTests.swift
-//  SwanList
+//  LinkedList
 //
 //  Created by Stanislav Pletnev on 2026-07-18.
 //  Copyright © 2026 Anobisoft. Licensed under the MIT License.
@@ -11,7 +11,7 @@ import Testing
 import Foundation
 import os
 import SwanCore
-import SwanList
+import LinkedList
 
 // MARK: - Mock Test Entity
 

@@ -3,7 +3,7 @@
 import PackageDescription
 
 let package = Package(
-    name: "SwanList",
+    name: "LinkedList",
     defaultLocalization: "en",
     platforms: [
         .macOS(.v13),
@@ -12,21 +12,21 @@ let package = Package(
         .watchOS(.v9)
     ],
     products: [
-        .library(name: "SwanList", targets: ["SwanList"])
+        .library(name: "LinkedList", targets: ["LinkedList"])
     ],
     dependencies: [
         .package(url: "https://github.com/SwanSuite/SwanCore", from: "1.1.0")
     ],
     targets: [
         .target(
-            name: "SwanList",
+            name: "LinkedList",
             dependencies: [.product(name: "SwanCore", package: "SwanCore")],
             path: "Sources"
         ),
         .testTarget(
-            name: "SwanListTests",
+            name: "LinkedListTests",
             dependencies: [
-                "SwanList",
+                "LinkedList",
                 .product(name: "SwanCore", package: "SwanCore")
             ],
             path: "Tests"

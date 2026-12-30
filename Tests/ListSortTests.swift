@@ -1,12 +1,12 @@
 //
 //  ListSortTests.swift
-//  SwanList
+//  LinkedList
 //
 //  Copyright © 2026 SwanSuite. Licensed under the MIT License.
 //
 
 import SwanCore
-import SwanList
+import LinkedList
 import Testing
 
 struct ListSortTests {
